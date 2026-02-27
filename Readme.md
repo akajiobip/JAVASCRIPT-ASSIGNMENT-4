@@ -1,3 +1,3 @@
-The execution time is O(n) (linear time) because the loop runs once for each value.
+How long does it takes to excute do something in this code? Ans.The function takes approximately 60 seconds to excute because it uses a timed interval that rules repeatedly over fixed duration.
 
 
